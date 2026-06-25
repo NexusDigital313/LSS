@@ -1,0 +1,54 @@
+LSS — Linux Security Suite — Install
+=====================================
+
+Targets: Debian 12, Ubuntu 22.04/24.04, Kali. Needs Python 3.10+ and root.
+
+You received: lss-1.0.1-py3-none-any.whl  (+ SHA256SUMS)
+Personal / Commercial buyers also received a LICENSE KEY by email.
+
+
+1) (Recommended) Verify the download
+------------------------------------
+   sha256sum -c SHA256SUMS
+   # optional, stronger: cosign verify-blob — see the release page.
+
+
+2) Install (isolated venv — safe on Debian 12 / PEP 668)
+--------------------------------------------------------
+   sudo apt update && sudo apt install -y python3-venv
+   sudo python3 -m venv /opt/lss
+   sudo /opt/lss/bin/pip install ./lss-1.0.1-py3-none-any.whl
+   sudo ln -sf /opt/lss/bin/lss /usr/local/sbin/lss
+
+   Check it:
+   sudo lss --version          # -> lss 1.0.1
+
+
+3) Audit (free, read-only — changes nothing)
+--------------------------------------------
+   sudo lss audit              # writes a JSON log + an HTML report you can open
+   sudo lss harden --dry-run   # free preview of what hardening WOULD change
+
+
+4) Activate your license (Personal / Commercial)
+------------------------------------------------
+   sudo lss license activate <YOUR-KEY>     # one online check, then works offline
+   sudo lss license status
+
+
+5) Harden — and undo if needed
+------------------------------
+   sudo lss harden --confirm   # applies the fixes (requires an active license)
+   sudo lss rollback --last    # reverse the last run — ALWAYS free
+
+   Tip: keep a second root session open during your first harden, and run
+   `sudo lss audit` + read the report before applying anything.
+
+
+Running on your own machines without a key?
+-------------------------------------------
+   export LSS_ENFORCE_LICENSE=0     # disables the license gate for self-hosting
+
+
+Support: reply to your purchase receipt.
+Full documentation: README, included in the release.
