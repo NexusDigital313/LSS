@@ -21,7 +21,7 @@ done
 DEPS="$(mktemp -d)"
 trap 'rm -rf "$DEPS"' EXIT
 if ! "$PY" -c 'import rich' >/dev/null 2>&1; then
-  BUNDLE_VENDOR="/private/tmp/claude-501/-Users-jacob/8acf0fd5-08fa-4477-a0e6-1154a1a7341a/scratchpad/lss-usb/vendor"
+  BUNDLE_VENDOR="$HOME/Desktop/lss-usb/vendor"
   if compgen -G "$BUNDLE_VENDOR/*.whl" >/dev/null 2>&1; then
     for w in "$BUNDLE_VENDOR"/*.whl; do "$PY" -m zipfile -e "$w" "$DEPS" >/dev/null; done
   else
