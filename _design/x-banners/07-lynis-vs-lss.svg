@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1014"/><stop offset="1" stop-color="#070b0e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.32" r="0.6">
+      <stop offset="0" stop-color="#00d75f" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#00d75f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panelOld" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#11151a"/><stop offset="1" stop-color="#0a0d11"/>
+    </linearGradient>
+    <linearGradient id="panelNew" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1820"/><stop offset="1" stop-color="#0a0f14"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="16" stdDeviation="26" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="gl" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="1600" height="900" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1600" height="900" fill="url(#glow)"/>
+
+  <!-- corner ticks -->
+  <g stroke="#00d75f" stroke-width="2" stroke-opacity="0.6" fill="none" stroke-linecap="round" filter="url(#gl)">
+    <path d="M 60 92 L 60 60 L 92 60"/><path d="M 1540 92 L 1540 60 L 1508 60"/>
+    <path d="M 60 808 L 60 840 L 92 840"/><path d="M 1540 808 L 1540 840 L 1508 840"/>
+  </g>
+
+  <!-- header -->
+  <text x="800" y="70" text-anchor="middle" font-family="Menlo, monospace" font-size="16" letter-spacing="5" fill="#58d1eb"><tspan fill="#00d75f">// </tspan>CIS HARDENING — SAME AUDIT, TWO LOOKS</text>
+  <text x="800" y="116" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#e8edf2">206 CIS controls. <tspan fill="#3df58a">One of them looks like 2026.</tspan></text>
+
+  <!-- window labels -->
+  <text x="64" y="160" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#c5c8c6">LYNIS <tspan font-weight="400" fill="#808080">— the standard</tspan></text>
+  <text x="1536" y="160" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#3df58a">LSS <tspan font-weight="400" fill="#58d1eb">— the reskin</tspan></text>
+
+  <!-- ===================== LEFT: LYNIS ===================== -->
+  <g filter="url(#shadow)"><rect x="64" y="176" width="704" height="636" rx="14" fill="url(#panelOld)" stroke="#222a33"/></g>
+  <path d="M 64 190 Q 64 176 78 176 L 754 176 Q 768 176 768 190 L 768 220 L 64 220 Z" fill="#161b21"/>
+  <line x1="64" y1="220" x2="768" y2="220" stroke="#05080b"/>
+  <circle cx="92" cy="198" r="6.5" fill="#ff5f57"/><circle cx="116" cy="198" r="6.5" fill="#febc2e"/><circle cx="140" cy="198" r="6.5" fill="#28c840"/>
+  <text x="416" y="203" text-anchor="middle" font-family="Menlo, monospace" font-size="13" fill="#6b7178">user@host: ~ — lynis</text>
+
+  <g font-family="Menlo, monospace" font-size="16.5">
+    <text x="92" y="258" fill="#b9bdc2"><tspan fill="#7d8388">$</tspan> sudo lynis audit system</text>
+    <text x="92" y="318" fill="#d6dade">[+] Boot and services</text>
+    <text x="108" y="348" fill="#b9bdc2">- Checking UEFI boot</text><text x="740" y="348" text-anchor="end" fill="#6fb98a">[ OK ]</text>
+    <text x="108" y="378" fill="#b9bdc2">- Service manager</text><text x="740" y="378" text-anchor="end" fill="#b9bdc2">[ systemd ]</text>
+    <text x="92" y="408" fill="#d6dade">[+] Hardening</text>
+    <text x="108" y="438" fill="#b9bdc2">- Installed compiler</text><text x="740" y="438" text-anchor="end" fill="#b9bdc2">[ FOUND ]</text>
+    <text x="108" y="468" fill="#b9bdc2">- Checking core dumps config</text><text x="740" y="468" text-anchor="end" fill="#cf6b5f">[ WARNING ]</text>
+    <text x="108" y="498" fill="#b9bdc2">- Checking ASLR status</text><text x="740" y="498" text-anchor="end" fill="#6fb98a">[ OK ]</text>
+    <text x="92" y="528" fill="#d6dade">[+] Malware</text>
+    <text x="108" y="558" fill="#b9bdc2">- Checking rkhunter</text><text x="740" y="558" text-anchor="end" fill="#b9bdc2">[ NOT FOUND ]</text>
+    <text x="92" y="624" fill="#c9a227">  Hardening index : 64 [############        ]</text>
+    <text x="92" y="654" fill="#7d8388">  Tests performed : 206</text>
+    <text x="92" y="690" fill="#c9a227">  Suggestions (40):</text>
+    <text x="108" y="720" fill="#9aa0a6">* Harden SSH configuration  <tspan fill="#7d8388">[SSH-7408]</tspan></text>
+  </g>
+
+  <!-- ===================== RIGHT: LSS ===================== -->
+  <g filter="url(#shadow)"><rect x="832" y="176" width="704" height="636" rx="14" fill="url(#panelNew)" stroke="#00d75f" stroke-opacity="0.30"/></g>
+  <path d="M 832 190 Q 832 176 846 176 L 1522 176 Q 1536 176 1536 190 L 1536 220 L 832 220 Z" fill="#101820"/>
+  <line x1="832" y1="220" x2="1536" y2="220" stroke="#05080b"/>
+  <circle cx="860" cy="198" r="6.5" fill="#ff5f57"/><circle cx="884" cy="198" r="6.5" fill="#febc2e"/><circle cx="908" cy="198" r="6.5" fill="#28c840"/>
+  <text x="1184" y="203" text-anchor="middle" font-family="Menlo, monospace" font-size="13" fill="#808080">root@host: ~ — lss</text>
+
+  <g font-family="Menlo, monospace" font-size="16.5">
+    <text x="858" y="256"><tspan fill="#3df58a" font-weight="700">▌ &gt;_  </tspan><tspan fill="#e8edf2" font-weight="700">LSS</tspan><tspan fill="#808080">   LINUX SECURITY SUITE</tspan></text>
+    <text x="858" y="290"><tspan fill="#00d75f" font-weight="700">$</tspan><tspan fill="#e8edf2"> sudo lss audit</tspan></text>
+    <text x="858" y="330" fill="#00d75f">── SSH Server ───────────────────────────────</text>
+    <text x="858" y="360"><tspan fill="#3df58a" font-weight="700">[+] </tspan><tspan fill="#3df58a" font-weight="700">5.2.1   </tspan><tspan fill="#c5c8c6">SSH protocol 2 only</tspan></text>
+    <text x="858" y="390"><tspan fill="#ff5f57" font-weight="700">[x] </tspan><tspan fill="#ff5f57" font-weight="700">5.2.5   </tspan><tspan fill="#c5c8c6">SSH root login disabled</tspan></text>
+    <text x="858" y="420"><tspan fill="#ffaf00" font-weight="700">[!] </tspan><tspan fill="#ffaf00" font-weight="700">5.2.8   </tspan><tspan fill="#c5c8c6">SSH idle timeout</tspan></text>
+    <text x="858" y="450" fill="#58d1eb">── Authentication ───────────────────────────</text>
+    <text x="858" y="480"><tspan fill="#ffd700" font-weight="700">[~] </tspan><tspan fill="#ffd700" font-weight="700">5.4.1   </tspan><tspan fill="#c5c8c6">Password expiration policy</tspan></text>
+    <text x="858" y="510"><tspan fill="#3df58a" font-weight="700">[+] </tspan><tspan fill="#3df58a" font-weight="700">5.3.1   </tspan><tspan fill="#c5c8c6">PAM password quality</tspan></text>
+  </g>
+
+  <!-- LSS scorecard -->
+  <text x="858" y="582" font-family="Menlo, monospace" font-size="22" font-weight="700"><tspan fill="#3df58a">95%  </tspan><tspan fill="#3df58a">████████████████</tspan><tspan fill="#1c2530">░</tspan><tspan fill="#3df58a">   HARDENED</tspan></text>
+  <text x="858" y="620" font-family="Menlo, monospace" font-size="16"><tspan fill="#3df58a">✔ </tspan><tspan fill="#c5c8c6">158 pass    </tspan><tspan fill="#ff5f57">✘ </tspan><tspan fill="#c5c8c6">4 fail    </tspan><tspan fill="#ffd700">◐ </tspan><tspan fill="#c5c8c6">40 manual    </tspan><tspan fill="#58d1eb">↺ </tspan><tspan fill="#c5c8c6">reversible</tspan></text>
+
+  <rect x="858" y="660" width="500" height="46" rx="10" fill="#0a0f14" stroke="#00d75f" stroke-opacity="0.4"/>
+  <text x="880" y="689" font-family="Menlo, monospace" font-size="16.5"><tspan fill="#00d75f">▸ </tspan><tspan fill="#3df58a" font-weight="700">sudo lss harden </tspan><tspan fill="#ffaf00" font-weight="700">--confirm</tspan></text>
+
+  <!-- center VS -->
+  <line x1="800" y1="250" x2="800" y2="740" stroke="#00d75f" stroke-width="1" stroke-opacity="0.14"/>
+  <circle cx="800" cy="494" r="30" fill="#0b1014" stroke="#00d75f" stroke-opacity="0.6" filter="url(#gl)"/>
+  <text x="800" y="501" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#3df58a">vs</text>
+
+  <!-- footer -->
+  <text x="800" y="862" text-anchor="middle" font-family="Menlo, monospace" font-size="15" fill="#5a6066">Same 206 CIS controls <tspan fill="#4e4e4e">·</tspan> every change <tspan fill="#c5c8c6">reversible</tspan> <tspan fill="#4e4e4e">·</tspan> audit free, harden from <tspan fill="#ffd700">$149</tspan></text>
+</svg>
