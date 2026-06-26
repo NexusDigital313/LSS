@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1014"/>
+      <stop offset="1" stop-color="#070b0e"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3df58a"/>
+      <stop offset="1" stop-color="#00d75f"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00d75f"/>
+      <stop offset="1" stop-color="#3df58a"/>
+    </linearGradient>
+    <linearGradient id="termGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0c1218"/>
+      <stop offset="1" stop-color="#090d11"/>
+    </linearGradient>
+    <radialGradient id="bloomGreen" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00d75f" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#00d75f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bloomCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#58d1eb" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#58d1eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#04070a" stop-opacity="0.7"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softglow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="winShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="34" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="1600" height="900" fill="url(#bgGrad)"/>
+  <ellipse cx="320" cy="270" rx="520" ry="430" fill="url(#bloomGreen)"/>
+  <ellipse cx="1300" cy="430" rx="520" ry="430" fill="url(#bloomGreen)"/>
+  <ellipse cx="1080" cy="820" rx="620" ry="320" fill="url(#bloomCyan)"/>
+
+  <!-- ================= LEFT COLUMN ================= -->
+  <!-- eyebrow pill -->
+  <rect x="94" y="120" width="256" height="32" rx="16" fill="#00d75f" fill-opacity="0.08" stroke="#00d75f" stroke-opacity="0.35"/>
+  <circle cx="116" cy="136" r="4.5" fill="#3df58a" filter="url(#softglow)"/>
+  <text x="132" y="141" font-family="Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#3df58a">CIS BENCHMARK · v1.0.1</text>
+
+  <!-- wordmark -->
+  <text x="92" y="302" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="bold" font-size="170" letter-spacing="2" fill="url(#greenGrad)" filter="url(#glow)">LSS</text>
+  <text x="98" y="350" font-family="Menlo, monospace" font-size="17" letter-spacing="4.2" fill="#c5c8c6">LINUX SECURITY SUITE</text>
+  <rect x="100" y="362" width="288" height="3" rx="1.5" fill="url(#greenGrad)"/>
+
+  <!-- tagline -->
+  <text x="98" y="414" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" fill="#e8edf2">Harden Linux against 206 CIS-aligned</text>
+  <text x="98" y="444" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" fill="#e8edf2">controls. Undo any of them</text>
+  <text x="98" y="474" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="21" fill="#c5c8c6">in one command.</text>
+
+  <!-- install chip -->
+  <rect x="94" y="520" width="392" height="50" rx="12" fill="#12181f" stroke="#00d75f" stroke-opacity="0.4"/>
+  <text x="116" y="551" font-family="Menlo, monospace" font-size="15.5">
+    <tspan fill="#00d75f">$</tspan><tspan fill="#e8edf2"> pip install lss &amp;&amp; sudo lss audit</tspan>
+  </text>
+
+  <!-- platforms + version -->
+  <text x="98" y="612" font-family="Menlo, monospace" font-size="15" letter-spacing="1" fill="#58d1eb">Debian · Ubuntu · Kali</text>
+  <text x="98" y="640" font-family="Menlo, monospace" font-size="13" fill="#808080">v1.0.1 — aligned to CIS Debian 12 v1.0.0</text>
+
+  <!-- pricing pill -->
+  <rect x="94" y="694" width="338" height="46" rx="23" fill="#0d1117" stroke="#ffd700" stroke-opacity="0.45"/>
+  <text x="263" y="722" text-anchor="middle" font-family="Menlo, monospace" font-size="15.5" fill="#ffd700">Audit free — harden from $149</text>
+
+  <!-- ================= RIGHT: TERMINAL ================= -->
+  <g filter="url(#winShadow)">
+    <rect x="600" y="110" width="930" height="680" rx="16" fill="url(#termGrad)" stroke="#1c2530"/>
+  </g>
+  <!-- title bar -->
+  <path d="M600,156 V126 A16,16 0 0 1 616,110 H1514 A16,16 0 0 1 1530,126 V156 Z" fill="#12181f"/>
+  <line x1="601" y1="111" x2="1529" y2="111" stroke="#ffffff" stroke-opacity="0.06"/>
+  <line x1="600" y1="156" x2="1530" y2="156" stroke="#05080b"/>
+  <line x1="600" y1="157" x2="1530" y2="157" stroke="#1c2530" stroke-opacity="0.6"/>
+  <circle cx="628" cy="133" r="8" fill="#ff5f57"/>
+  <circle cx="654" cy="133" r="8" fill="#febc2e"/>
+  <circle cx="680" cy="133" r="8" fill="#28c840"/>
+  <text x="1065" y="139" text-anchor="middle" font-family="Menlo, monospace" font-size="14.5" fill="#808080">lss — audit</text>
+
+  <!-- prompt + logs -->
+  <text x="636" y="205" font-family="Menlo, monospace" font-size="19">
+    <tspan fill="#00d75f" font-weight="bold">$</tspan><tspan fill="#e8edf2"> sudo lss audit</tspan>
+  </text>
+  <text x="636" y="242" font-family="Menlo, monospace" font-size="15">
+    <tspan fill="#58d1eb">[ok]</tspan><tspan fill="#808080"> profile loaded — CIS Debian 12 v1.0.0</tspan>
+  </text>
+  <text x="636" y="270" font-family="Menlo, monospace" font-size="15">
+    <tspan fill="#58d1eb">[ok]</tspan><tspan fill="#808080"> enumerated 206 controls across 14 sections</tspan>
+  </text>
+  <text x="636" y="298" font-family="Menlo, monospace" font-size="15">
+    <tspan fill="#00d75f">[run]</tspan><tspan fill="#808080"> auditing posture ...</tspan>
+  </text>
+
+  <!-- scorecard panel -->
+  <rect x="636" y="330" width="432" height="218" rx="12" fill="#0d1117" stroke="#ffffff" stroke-opacity="0.06"/>
+  <text x="658" y="360" font-family="Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#808080">CONTROL</text>
+  <text x="1050" y="360" text-anchor="end" font-family="Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#808080">STATUS</text>
+  <line x1="658" y1="370" x2="1050" y2="370" stroke="#ffffff" stroke-opacity="0.06"/>
+
+  <!-- rows -->
+  <g font-family="Menlo, monospace" font-size="14">
+    <text x="658" y="392"><tspan fill="#58d1eb">1.1.2</tspan><tspan fill="#b2b2b2">  Disable unused filesystems</tspan></text>
+    <circle cx="1004" cy="388" r="4" fill="#00d75f"/><text x="1050" y="392" text-anchor="end" fill="#00d75f">PASS</text>
+
+    <text x="658" y="420"><tspan fill="#58d1eb">1.4.1</tspan><tspan fill="#b2b2b2">  Bootloader password set</tspan></text>
+    <circle cx="1004" cy="416" r="4" fill="#00d75f"/><text x="1050" y="420" text-anchor="end" fill="#00d75f">PASS</text>
+
+    <text x="658" y="448"><tspan fill="#58d1eb">3.3.1</tspan><tspan fill="#b2b2b2">  Source-routed packets off</tspan></text>
+    <circle cx="1004" cy="444" r="4" fill="#00d75f"/><text x="1050" y="448" text-anchor="end" fill="#00d75f">PASS</text>
+
+    <text x="658" y="476"><tspan fill="#58d1eb">3.3.9</tspan><tspan fill="#b2b2b2">  IP forwarding enabled</tspan></text>
+    <circle cx="1006" cy="472" r="4" fill="#ffaf00"/><text x="1050" y="476" text-anchor="end" fill="#ffaf00">WARN</text>
+
+    <text x="658" y="504"><tspan fill="#58d1eb">4.1.4</tspan><tspan fill="#b2b2b2">  auditd service inactive</tspan></text>
+    <circle cx="1010" cy="500" r="4" fill="#ff5f57"/><text x="1050" y="504" text-anchor="end" fill="#ff5f57">FAIL</text>
+
+    <text x="658" y="532"><tspan fill="#58d1eb">5.2.5</tspan><tspan fill="#b2b2b2">  SSH root login disabled</tspan></text>
+    <circle cx="1004" cy="528" r="4" fill="#00d75f"/><text x="1050" y="532" text-anchor="end" fill="#00d75f">PASS</text>
+  </g>
+
+  <!-- posture card -->
+  <rect x="1112" y="330" width="382" height="218" rx="12" fill="#0d1117" stroke="#00d75f" stroke-opacity="0.18"/>
+  <text x="1136" y="360" font-family="Menlo, monospace" font-size="12" letter-spacing="2" fill="#808080">POSTURE SCORE</text>
+  <text x="1470" y="360" text-anchor="end" font-family="Menlo, monospace" font-size="14" fill="#3df58a">+55</text>
+  <text x="1136" y="392" font-family="Menlo, monospace" font-size="14" fill="#808080">baseline <tspan fill="#ffaf00">41</tspan>/100</text>
+  <text x="1136" y="480" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="bold" font-size="104" fill="url(#greenGrad)" filter="url(#glow)">96</text>
+  <text x="1282" y="480" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" fill="#808080">/100</text>
+  <rect x="1136" y="500" width="334" height="10" rx="5" fill="#1b2330"/>
+  <rect x="1136" y="500" width="320" height="10" rx="5" fill="url(#barGrad)" filter="url(#softglow)"/>
+  <text x="1136" y="534" font-family="Menlo, monospace" font-size="14"><tspan fill="#3df58a">hardened</tspan><tspan fill="#808080"> · 166 controls auto-fixed</tspan></text>
+
+  <!-- summary block -->
+  <line x1="636" y1="586" x2="1494" y2="586" stroke="#ffffff" stroke-opacity="0.07"/>
+  <text x="636" y="616" font-family="Menlo, monospace" font-size="15">
+    <tspan fill="#3df58a">166</tspan><tspan fill="#808080"> of </tspan><tspan fill="#e8edf2">206</tspan><tspan fill="#808080"> controls auto-fixed · every change journaled &amp; reversible</tspan>
+  </text>
+  <text x="636" y="650" font-family="Menlo, monospace" font-size="15">
+    <tspan fill="#00d75f" font-weight="bold">$</tspan><tspan fill="#e8edf2"> sudo lss rollback --last</tspan><tspan fill="#4e4e4e">   # undo any change in one command</tspan>
+  </text>
+  <rect x="1182" y="637" width="9" height="18" fill="#00d75f" fill-opacity="0.9"/>
+  <text x="636" y="686" font-family="Menlo, monospace" font-size="15">
+    <tspan fill="#3df58a">[done]</tspan><tspan fill="#808080"> posture </tspan><tspan fill="#ffaf00">41</tspan><tspan fill="#808080"> → </tspan><tspan fill="#3df58a">96/100</tspan><tspan fill="#808080"> · 2.4s · 0 errors</tspan>
+  </text>
+
+  <!-- vignette on top -->
+  <rect x="0" y="0" width="1600" height="900" fill="url(#vignette)"/>
+</svg>

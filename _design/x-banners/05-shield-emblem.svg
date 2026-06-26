@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#58d1eb"/>
+      <stop offset="0.55" stop-color="#3df58a"/>
+      <stop offset="1" stop-color="#00d75f"/>
+    </linearGradient>
+    <linearGradient id="wg" x1="705" y1="0" x2="1140" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#58d1eb"/>
+      <stop offset="0.5" stop-color="#3df58a"/>
+      <stop offset="1" stop-color="#00d75f"/>
+    </linearGradient>
+    <radialGradient id="bgGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00d75f" stop-opacity="0.20"/>
+      <stop offset="0.45" stop-color="#0c5f3a" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0a0e12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgGlow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#58d1eb" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#0a0e12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="lockGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#3df58a" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#00d75f" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#00d75f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12181f"/>
+      <stop offset="1" stop-color="#070b0e"/>
+    </linearGradient>
+    <clipPath id="shieldClip">
+      <path d="M 300 210 L 580 210 L 580 460 Q 580 590 440 715 Q 300 590 300 460 Z"/>
+    </clipPath>
+    <filter id="blurStrong" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="lockGlowF" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7" result="b"/>
+      <feFlood flood-color="#00d75f" flood-opacity="0.85"/>
+      <feComposite in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="textGlow" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" result="b"/>
+      <feFlood flood-color="#00d75f" flood-opacity="0.45"/>
+      <feComposite in2="b" operator="in" result="g"/>
+      <feMerge>
+        <feMergeNode in="g"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="1600" height="900" fill="#0a0e12"/>
+  <rect x="0" y="0" width="1600" height="900" fill="#0d1117" fill-opacity="0.4"/>
+  <ellipse cx="450" cy="450" rx="560" ry="520" fill="url(#bgGlow)"/>
+  <ellipse cx="1280" cy="190" rx="520" ry="380" fill="url(#bgGlow2)"/>
+
+  <!-- corner frame ticks -->
+  <g stroke="#2c3a3a" stroke-width="1.5" stroke-opacity="0.8" fill="none" stroke-linecap="square">
+    <path d="M 60 96 L 60 60 L 96 60"/>
+    <path d="M 1540 60 L 1540 60 M 1504 60 L 1540 60 L 1540 96"/>
+    <path d="M 60 804 L 60 840 L 96 840"/>
+    <path d="M 1504 840 L 1540 840 L 1540 804"/>
+  </g>
+
+  <!-- ===================== SHIELD EMBLEM ===================== -->
+  <!-- outer glow -->
+  <path d="M 300 210 L 580 210 L 580 460 Q 580 590 440 715 Q 300 590 300 460 Z"
+        fill="none" stroke="#00d75f" stroke-width="3" stroke-opacity="0.9" filter="url(#blurStrong)"/>
+  <!-- panel fill -->
+  <path d="M 300 210 L 580 210 L 580 460 Q 580 590 440 715 Q 300 590 300 460 Z" fill="url(#panel)"/>
+
+  <!-- stacked terminal log rows (clipped to shield) -->
+  <g clip-path="url(#shieldClip)">
+    <rect x="300" y="210" width="280" height="510" fill="url(#cg)" fill-opacity="0.06"/>
+    <g>
+      <circle cx="320" cy="235.5" r="3" fill="#3df58a" fill-opacity="0.85"/><rect x="332" y="232" width="196" height="7" rx="3.5" fill="#3df58a" fill-opacity="0.55"/>
+      <circle cx="320" cy="262.5" r="3" fill="#58d1eb" fill-opacity="0.8"/><rect x="332" y="259" width="150" height="7" rx="3.5" fill="#58d1eb" fill-opacity="0.45"/>
+      <circle cx="320" cy="289.5" r="3" fill="#3df58a" fill-opacity="0.85"/><rect x="332" y="286" width="228" height="7" rx="3.5" fill="#3df58a" fill-opacity="0.5"/>
+      <circle cx="320" cy="316.5" r="3" fill="#ffd700" fill-opacity="0.6"/><rect x="332" y="313" width="118" height="7" rx="3.5" fill="#ffd700" fill-opacity="0.3"/>
+      <circle cx="320" cy="343.5" r="3" fill="#3df58a" fill-opacity="0.8"/><rect x="332" y="340" width="176" height="7" rx="3.5" fill="#3df58a" fill-opacity="0.5"/>
+      <circle cx="320" cy="370.5" r="3" fill="#58d1eb" fill-opacity="0.75"/><rect x="332" y="367" width="92" height="7" rx="3.5" fill="#58d1eb" fill-opacity="0.4"/>
+      <circle cx="320" cy="397.5" r="3" fill="#3df58a" fill-opacity="0.8"/><rect x="332" y="394" width="210" height="7" rx="3.5" fill="#3df58a" fill-opacity="0.45"/>
+      <circle cx="320" cy="424.5" r="3" fill="#58d1eb" fill-opacity="0.7"/><rect x="332" y="421" width="140" height="7" rx="3.5" fill="#58d1eb" fill-opacity="0.4"/>
+      <circle cx="320" cy="451.5" r="3" fill="#3df58a" fill-opacity="0.8"/><rect x="332" y="448" width="168" height="7" rx="3.5" fill="#3df58a" fill-opacity="0.5"/>
+      <circle cx="320" cy="478.5" r="3" fill="#ffd700" fill-opacity="0.55"/><rect x="332" y="475" width="108" height="7" rx="3.5" fill="#ffd700" fill-opacity="0.28"/>
+      <circle cx="320" cy="505.5" r="3" fill="#3df58a" fill-opacity="0.8"/><rect x="332" y="502" width="188" height="7" rx="3.5" fill="#3df58a" fill-opacity="0.48"/>
+      <circle cx="320" cy="532.5" r="3" fill="#58d1eb" fill-opacity="0.7"/><rect x="332" y="529" width="128" height="7" rx="3.5" fill="#58d1eb" fill-opacity="0.38"/>
+      <circle cx="320" cy="559.5" r="3" fill="#3df58a" fill-opacity="0.75"/><rect x="332" y="556" width="158" height="7" rx="3.5" fill="#3df58a" fill-opacity="0.45"/>
+      <circle cx="320" cy="586.5" r="3" fill="#58d1eb" fill-opacity="0.65"/><rect x="332" y="583" width="98" height="7" rx="3.5" fill="#58d1eb" fill-opacity="0.35"/>
+      <circle cx="320" cy="613.5" r="3" fill="#3df58a" fill-opacity="0.7"/><rect x="332" y="610" width="138" height="7" rx="3.5" fill="#3df58a" fill-opacity="0.4"/>
+      <circle cx="320" cy="640.5" r="3" fill="#3df58a" fill-opacity="0.65"/><rect x="332" y="637" width="116" height="7" rx="3.5" fill="#3df58a" fill-opacity="0.35"/>
+    </g>
+  </g>
+
+  <!-- calm panel + halo behind lock -->
+  <ellipse cx="440" cy="418" rx="98" ry="116" fill="#070b0e" fill-opacity="0.82"/>
+  <circle cx="440" cy="412" r="118" fill="url(#lockGlow)" fill-opacity="0.6"/>
+
+  <!-- padlock emblem -->
+  <g filter="url(#lockGlowF)">
+    <path d="M 414 400 L 414 374 A 26 26 0 0 1 466 374 L 466 400" fill="none" stroke="url(#cg)" stroke-width="11" stroke-linecap="round"/>
+    <rect x="392" y="398" width="96" height="84" rx="13" fill="#0b1014" fill-opacity="0.9" stroke="url(#cg)" stroke-width="4"/>
+    <circle cx="440" cy="430" r="9" fill="#3df58a"/>
+    <path d="M 435 437 L 445 437 L 442 460 L 438 460 Z" fill="#3df58a"/>
+  </g>
+
+  <!-- crisp shield outline on top -->
+  <path d="M 300 210 L 580 210 L 580 460 Q 580 590 440 715 Q 300 590 300 460 Z"
+        fill="none" stroke="url(#cg)" stroke-width="3.5"/>
+  <path d="M 300 210 L 580 210 L 580 460 Q 580 590 440 715 Q 300 590 300 460 Z"
+        fill="none" stroke="#0a0e12" stroke-width="1" stroke-opacity="0.5"/>
+
+  <!-- ===================== WORDMARK / COPY ===================== -->
+  <!-- kicker -->
+  <g>
+    <rect x="705" y="139" width="11" height="11" fill="#00d75f"/>
+    <text x="730" y="150" font-family="Menlo, monospace" font-size="19" letter-spacing="6" fill="#58d1eb" fill-opacity="0.95">CIS-ALIGNED LINUX HARDENING</text>
+  </g>
+
+  <!-- LSS big wordmark -->
+  <text x="700" y="382" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="218" font-weight="700" letter-spacing="4" fill="url(#wg)" filter="url(#textGlow)">LSS</text>
+
+  <!-- spelled-out lockup -->
+  <text x="708" y="442" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="44" font-weight="600" letter-spacing="7" fill="#e8edf2">Linux Security Suite</text>
+
+  <!-- divider -->
+  <line x1="708" y1="466" x2="1300" y2="466" stroke="#2c3a3a" stroke-width="1.5"/>
+
+  <!-- subtitle -->
+  <text x="708" y="504" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="29" font-weight="400">
+    <tspan fill="#00d75f" font-weight="600">206 CIS controls.</tspan><tspan fill="#c5c8c6"> Every change reversible.</tspan>
+  </text>
+
+  <!-- distro line -->
+  <text x="708" y="546" font-family="Menlo, monospace" font-size="20" letter-spacing="3" fill="#ffaf00" fill-opacity="0.92">Debian · Ubuntu · Kali</text>
+
+  <!-- stat chips -->
+  <g font-family="Menlo, monospace" font-size="20" fill="#e8edf2">
+    <rect x="708" y="578" width="224" height="48" rx="8" fill="#12181f" stroke="#243240" stroke-width="1.5"/>
+    <circle cx="730" cy="602" r="4.5" fill="#00d75f"/>
+    <text x="746" y="609">206 controls</text>
+
+    <rect x="950" y="578" width="224" height="48" rx="8" fill="#12181f" stroke="#243240" stroke-width="1.5"/>
+    <circle cx="972" cy="602" r="4.5" fill="#58d1eb"/>
+    <text x="988" y="609">166 auto-fixed</text>
+
+    <rect x="1192" y="578" width="250" height="48" rx="8" fill="#12181f" stroke="#243240" stroke-width="1.5"/>
+    <circle cx="1214" cy="602" r="4.5" fill="#ffd700"/>
+    <text x="1230" y="609">journaled rollback</text>
+  </g>
+
+  <!-- install pill -->
+  <g>
+    <rect x="708" y="660" width="520" height="56" rx="10" fill="#070b0e" stroke="#1e3a2c" stroke-width="1.5"/>
+    <text x="730" y="696" font-family="Menlo, monospace" font-size="22">
+      <tspan fill="#ffd700">$ </tspan><tspan fill="#3df58a">pip install lss</tspan><tspan fill="#808080"> &amp;&amp; </tspan><tspan fill="#3df58a">sudo lss audit</tspan>
+    </text>
+  </g>
+
+  <!-- footer -->
+  <line x1="708" y1="772" x2="1540" y2="772" stroke="#1a2430" stroke-width="1.5"/>
+  <text x="708" y="804" font-family="Menlo, monospace" font-size="17" fill="#808080">v1.0.1 · aligned to CIS Debian 12 v1.0.0</text>
+  <text x="1540" y="804" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" fill="#b2b2b2">Audit free <tspan fill="#4e4e4e">—</tspan> harden from <tspan fill="#ffd700" font-weight="600">$149</tspan></text>
+</svg>
