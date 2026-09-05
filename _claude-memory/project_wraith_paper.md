@@ -4,6 +4,17 @@ description: Wraith paper v1 published on Zenodo with permanent DOI — priority
 type: project
 originSessionId: e5f29db5-3634-4628-9397-eb9fe51792f0
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 Wraith paper v1 published on Zenodo on 2026-04-13 (EDT) / 2026-04-14 (UTC).
 
 - **DOI:** 10.5281/zenodo.19561081

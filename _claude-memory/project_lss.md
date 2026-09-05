@@ -4,6 +4,17 @@ description: Commercial product — CIS-aligned Linux hardening tool with audit,
 type: project
 originSessionId: 157dae7e-c185-433e-9b11-9c7b267d7939
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 **Product:** The Linux Security Suite — one-command audit + harden + rollback + printable report for Debian/Ubuntu/Kali servers (RHEL/Rocky in v1.1). Aligned to CIS Benchmark.
 
 **Parent brand:** undecided. User considered "Nexus Digital Solutions" (`.com` taken since 2005), "THINK!DIGITAL" (punctuation problem, `.com` taken), "Nexxus" (collides with the major hair-care brand — recommended against). Decision deferred — product can ship without parent brand resolved.

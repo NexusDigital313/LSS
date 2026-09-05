@@ -4,6 +4,17 @@ description: Active comprehensive security audit on Kali Live system; tracks LSS
 type: project
 originSessionId: bc3adf0b-ef59-435d-b6f0-2fb8a61b01f1
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 Started comprehensive security audit + lockdown on user's Kali Live system 2026-04-22. Working through findings one at a time per user pacing preference.
 
 **LSS audit complete:** 83% (170/204 controls passing), 7 fails, 27 warnings.

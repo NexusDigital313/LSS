@@ -4,6 +4,17 @@ description: When reviewing LSS (or similar config-management/hardening) fixes, 
 type: feedback
 originSessionId: 8d32d660-ddb0-44eb-9842-bede868e8f90
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 **Rule:** When reviewing or writing LSS auto-fix functions (or any similar tool that audits + remediates system configuration), actively hunt for the *cosmetic-pass* bug class. Six instances were caught in v0.5.0 pre-ship review, suggesting it's a population-level pattern, not isolated.
 
 ## The pattern

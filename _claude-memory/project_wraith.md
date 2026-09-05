@@ -4,6 +4,17 @@ description: J. Parmenter's manifold-based C2 detection framework — fully impl
 type: project
 originSessionId: 28a40676-dc20-41c3-ba90-78352e47352e
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 Wraith Cloak is J. Parmenter's (contact@ironbred.io) C2 detection framework, described in an academic paper (wraith_paper.pdf at /home/kali/wraith_paper.pdf). The core innovation is using OS-level telemetry manifold distance to detect C2 implants regardless of evasion techniques.
 
 **Why:** No vendor offers the full detect -> deceive -> neutralize -> collect evidence loop. The deception technology market is ~$2.5B (2025) growing to ~$5.5B by 2030. The paper proposes a falsifiable experiment using blind dual-layer validation (Cohen's kappa + permutation testing).

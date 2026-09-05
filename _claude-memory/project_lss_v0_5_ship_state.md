@@ -4,6 +4,17 @@ description: Current shippable state of the Linux Security Suite — committed, 
 type: project
 originSessionId: 8d32d660-ddb0-44eb-9842-bede868e8f90
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 **As of 2026-04-28**, LSS v0.5.0 is committed, tagged, and packaged. Working tree is clean. The release is in a ship-ready state pending external steps (none of which are technical work — they're things the user must do themselves or with my drafting).
 
 ## Repository state

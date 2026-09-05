@@ -4,6 +4,17 @@ description: CLI tutor that loads any Linux program's --help/man into an LLM and
 type: project
 originSessionId: 6071f5e1-b94d-45dd-b172-e5286d9ef087
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 **Sintax** — `sintax --tutor <program>` opens a REPL that explains a program's flags in plain English. Translates shorthand (the letters of `-iL`, `-sS`, etc.), uses everyday words, refuses to compose commands or recommend workflows. Stdlib-only at runtime; ships as a pipx package.
 
 ## Where

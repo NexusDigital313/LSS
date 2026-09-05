@@ -4,6 +4,17 @@ description: Each destructive or risky action needs its own go-ahead, even if us
 type: feedback
 originSessionId: adde7662-fbb2-453f-8ae9-33d3820c487d
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 Destructive / risky actions (wipes, formats, dd to block devices, irreversible writes) each need their own explicit user go-ahead. Don't rely on blanket prior approval like "just do whatever" — that licenses small decisions inside a plan, not each new destructive step.
 
 If a destructive command is already running in the background and the user hits interrupt on a related tool call, **stop the running command or announce clearly that it's still running** — don't assume the interrupt was only on the foreground check.

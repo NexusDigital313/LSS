@@ -4,6 +4,17 @@ description: User is not an academic researcher; Wraith was born from being pers
 type: user
 originSessionId: 111c552e-c875-430a-b59d-32d3a91acca8
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 User is **not** a traditional academic researcher. Has no existing network in security research. Wraith originated because he was **personally targeted by a real C2 implant**, detected it, did the forensics, and derived the detection approach from that lived incident response experience.
 
 **How to apply:**

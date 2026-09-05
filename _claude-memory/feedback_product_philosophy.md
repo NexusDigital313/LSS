@@ -4,6 +4,17 @@ description: For commercial products, the quality bar is making the buyer recogn
 type: feedback
 originSessionId: 8d32d660-ddb0-44eb-9842-bede868e8f90
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 For any commercial product the user is shipping (LSS, Wraith, Sintax, future products), the quality bar is not "is it correct" or "does it work" — it's whether the output produces the reaction:
 
 > "I always had that thought but never knew I had that thought, and the answer answers it, and I didn't know I needed that, and I've always known that."

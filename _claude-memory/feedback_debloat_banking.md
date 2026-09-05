@@ -4,6 +4,17 @@ description: When debloating phones/systems, never assume preinstalled = unused.
 type: feedback
 originSessionId: 098510fb-0654-4f72-9644-5970ac346682
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 When debloating, do NOT classify preinstalled finance/banking/utility apps as "carrier push" or "promo bloat" without explicit confirmation from the user.
 
 **Why:** On 2026-04-24, during a Motorola 5G debloat, I uninstalled `com.onedebit.chime` (Chime bank), `com.sofi.mobile` (SoFi), and `com.meetcleo.cleo` (Cleo) thinking they were carrier promo junk. They were apps the user actively used. Because they lived in `/data/` (user-installed via carrier preload mechanism, not system image), `pm uninstall --user 0` wiped them fully — `install-existing` couldn't restore. User had to reinstall from Play Store.

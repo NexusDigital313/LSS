@@ -4,6 +4,17 @@ description: 2026-04-21 brutal review of LSS v0.1 found critical security and co
 type: project
 originSessionId: 23936941-354b-4050-968c-cedcdcd1855f
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 **Decision (2026-04-21):** Raise LSS to the quality standard the product *should* meet, not the standard our marketing claims. Landing page edited later to match the real product. No corner-cutting on the engineering pass.
 
 **Critical findings from review (must-fix in v0.1.1):**

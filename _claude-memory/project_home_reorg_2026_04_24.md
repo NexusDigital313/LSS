@@ -4,6 +4,17 @@ description: Final organized directory layout. 92 → 29 root items. Supersedes 
 type: project
 originSessionId: 86dc5f66-6e64-42eb-9e7e-4c0fed00e41f
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 Full professional reorganization completed 2026-04-24. Root went 92 → 61 → 40 → **29 items**.
 
 ## Top-level layout (numbered categories)

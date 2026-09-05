@@ -4,6 +4,17 @@ description: When presenting hardening options, frame them by how big a step the
 type: feedback
 originSessionId: b5468b7a-e92d-41bd-ba39-7b34e421242b
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 For any hardening decision (audit findings, lockdown choices, defense layering), evaluate options by **how big a jump in attacker capability/cost** they impose. Don't just satisfy compliance — pick the option that turns "any local network MITM" into "compromise multiple Tier-1 operators simultaneously," or "any local non-root process" into "kernel exploit," or similar real escalations.
 
 **Why:** User explicitly endorsed this framing after the chrony+NTS upgrade (2026-04-22 audit, finding 2.1.1) — went from systemd-timesyncd (any MITM can drift the clock) to chrony with NTS to Cloudflare + Netnod (must compromise multiple independent NTS operators AND break NTS crypto). User's response: "that whole meaningful jump — that's what I want system wide." This aligns with the user's threat model (real C2 targeting, Wraith author).

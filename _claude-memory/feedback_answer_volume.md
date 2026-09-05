@@ -4,6 +4,17 @@ description: Default to short, direct answers. Methodology, sourcing, derivation
 type: feedback
 originSessionId: c9e8b17c-d5df-401b-98b8-71a753831e40
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 When the user asks a question — including market/data questions — answer it directly and short. Don't pre-emptively show all reasoning chains, sourcing tables, methodology breakdowns, or every caveat. Save the long form for when they explicitly ask "show your work" or "why."
 
 **Why:** User flagged a 6-table, full-citation response to "do people want this" as "way too fucking much data ... I only asked a couple questions." They want answers, then ask follow-ups if they want depth. Treating every market question as if it needs a research report is overcalibration.

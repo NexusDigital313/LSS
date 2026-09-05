@@ -4,6 +4,17 @@ description: Project at /home/kali/projects/superclaude for authoring .md instru
 type: project
 originSessionId: 86dc5f66-6e64-42eb-9e7e-4c0fed00e41f
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 Directory: `/home/kali/projects/superclaude` (created 2026-04-24).
 
 Purpose: author `.md` files (CLAUDE.md, skills, prompts, playbooks) that shape Claude's behavior to be more effective at building money-making projects with the user.

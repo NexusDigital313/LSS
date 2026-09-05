@@ -1,4 +1,12 @@
 #!/usr/bin/env bash
+# Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+# Proprietary and Confidential.
+#
+# Unauthorized reproduction, copying, modification, distribution,
+# redistribution, publication, reverse engineering, decompilation, or
+# disassembly of this file, in whole or in part, via any medium, is
+# strictly prohibited without explicit prior written authorization.
+
 # Live demo of the LSS streaming audit UX (fade-in banner + streamed scan).
 # Self-bootstrapping: finds a python >=3.10 and ensures `rich` is importable,
 # pulling it from the offline USB bundle if present, else pip into a tmp dir.

@@ -4,6 +4,17 @@ description: 2026-05-01 — diagnosed why LSS work keeps "vanishing" between ses
 type: project
 originSessionId: 06a7e308-6840-4d0f-afb8-25ada4057619
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 **Diagnosis (2026-05-01):** User reports work disappears between sessions ("finished 10 times", "files don't save", "landing page got destroyed"). It is NOT user error and NOT persistence failure. Persistence is healthy — files saved during a session are present at the next read. The bug: **`.git` directories are being stripped from active project trees**, so commit history becomes unreachable even though working-tree files remain.
 
 **Concrete state at time of diagnosis:**

@@ -4,6 +4,17 @@ description: User owns two Motorola phones being treated as compromised; tooling
 type: project
 originSessionId: 1b392ade-3527-4c6b-91ce-24ac8237b84b
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 User owns two Motorola phones, both with unlocked bootloaders, both being treated as actively compromised as of 2026-04-30. Trigger: apps appearing on the phone(s) the user did not install or request.
 
 - **fogo** = Moto G 5G (2024), XT2417. Bootloader unlocked (cannot relock).

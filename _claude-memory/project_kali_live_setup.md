@@ -4,6 +4,17 @@ description: Decision rationale for the user's Chromebook + Kali Live system, in
 type: project
 originSessionId: bc3adf0b-ef59-435d-b6f0-2fb8a61b01f1
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 User's primary working system: Chromebook running Kali Live with LUKS-encrypted persistence. As of 2026-04-22.
 
 **Encrypted swap on the internal eMMC** (`/dev/mmcblk1p1`, 10.5 GB):

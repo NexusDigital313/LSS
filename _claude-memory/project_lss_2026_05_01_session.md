@@ -4,6 +4,17 @@ description: Implemented v1.1 path-resolver (HTML report → user home, not /var
 type: project
 originSessionId: 06a7e308-6840-4d0f-afb8-25ada4057619
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 **To resume this session:** read this file plus `project_lss_state_loss_2026_05_01.md`. The state-loss bug is the larger context; this file is the work that was done and what's left.
 
 ## What was implemented (2026-05-01)

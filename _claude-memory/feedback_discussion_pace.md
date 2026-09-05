@@ -4,6 +4,17 @@ description: For audits/refactors/option sets — discuss items one at a time, c
 type: feedback
 originSessionId: bc3adf0b-ef59-435d-b6f0-2fb8a61b01f1
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 When working through a queue of findings, options, or steps, discuss them **one at a time**, conversationally — not as a batch table.
 
 **Why:** During the 2026-04-22 security audit, I presented all 7 LSS failures + 5 categories of warnings + a "want me to proceed" question in one big response. User said: "youre moving way too fast. discuss fidining" — they want to engage with each finding individually, ask questions, and decide before the next one starts.

@@ -1,3 +1,13 @@
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 - [Wraith Project](project_wraith.md) — C2 detection framework: manifold-based detection, deception, neutralization, evidence
 - [Wraith Paper v1 Published](project_wraith_paper.md) — Zenodo DOI 10.5281/zenodo.19561081 (2026-04-13) — priority established
 - [User Profile](user_jparmenter.md) — J. Parmenter, independent security researcher, Wraith author

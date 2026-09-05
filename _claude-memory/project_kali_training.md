@@ -4,6 +4,17 @@ description: Embedded-terminal training app with command-validated lessons. Repl
 type: project
 originSessionId: 3d151677-f820-44ed-bf6b-9c6786b2f551
 ---
+
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 **What it is:** Electron app at `/home/kali/Kali Training v2 (embedded terminal, lesson validation)/kali-training-v2/`. Split-pane UI: lesson text on the left, real PTY (bash via node-pty) on the right. Lessons validate by matching the typed command against a regex AND optionally the PTY output against a second pattern, then auto-advance. Not a sandbox — user is on their real Kali host, lab dir is `/tmp/kali-training/module-<id>/`.
 
 **Why this architecture:** User specifically wanted embedded terminal; tried before, hit the technical wall. Chose this over quiz-only (Path A) and full-VM-per-module (Path C). Everyone-already-has-the-tools-on-Kali is the simplifying assumption.

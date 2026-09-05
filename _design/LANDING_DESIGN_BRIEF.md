@@ -1,3 +1,13 @@
+<!--
+  Copyright (c) 2026 Jacob Douglas Parmenter. All Rights Reserved.
+  Proprietary and Confidential.
+
+  Unauthorized reproduction, copying, modification, distribution,
+  redistribution, publication, reverse engineering, decompilation, or
+  disassembly of this file, in whole or in part, via any medium, is
+  strictly prohibited without explicit prior written authorization.
+-->
+
 # Linux Security Suite (LSS) — landing page design brief
 
 You're designing the marketing page(s) for **LSS**. Job #1: show **exactly what LSS does** — clearly, honestly, beautifully. Don't add capabilities it doesn't have, and don't dress it up as more than it is.
