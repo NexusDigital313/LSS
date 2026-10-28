@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lss"
+version = "1.0.1"
+description = "The Linux Security Suite — audit, harden, and rollback Linux hosts against the CIS Benchmark."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "J. Parmenter" }]
+license = { text = "Proprietary — commercial license required (see LICENSE)" }
+
+[project.scripts]
+lss = "lss.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lss*"]
